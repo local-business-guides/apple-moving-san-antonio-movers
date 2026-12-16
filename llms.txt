@@ -13,8 +13,8 @@
 - Moving and storage service
 
 ## Guides
-- [movers san antonio Interstate 10 East area](https://local-business-guides.github.io/apple-moving-san-antonio-movers/movers-san-antonio-interstate-10-east-area/): Compare movers san antonio Interstate 10 East area for a well-planned San Antonio move. Call Apple Moving to talk through your home or business needs.
 - [movers san antonio near Interstate 10 East area](https://local-business-guides.github.io/apple-moving-san-antonio-movers/movers-san-antonio-near-interstate-10-east-area/): Plan your home move with movers san antonio near Interstate 10 East area. Get practical San Antonio guidance and call Apple Moving to discuss your plan.
+- [movers san antonio Interstate 10 East area](https://local-business-guides.github.io/apple-moving-san-antonio-movers/movers-san-antonio-interstate-10-east-area/): Compare movers san antonio Interstate 10 East area for a well-planned San Antonio move. Call Apple Moving to talk through your home or business needs.
 - [movers san antonio in Interstate 10 East area San Antonio](https://local-business-guides.github.io/apple-moving-san-antonio-movers/movers-san-antonio-in-interstate-10-east-area-san-antonio/): Choose movers san antonio in Interstate 10 East area San Antonio for a clear moving plan. Call Apple Moving to discuss your home relocation today.
 - [Best movers san antonio near Interstate 10 East area](https://local-business-guides.github.io/apple-moving-san-antonio-movers/best-movers-san-antonio-near-interstate-10-east-area/): Find best movers san antonio near Interstate 10 East area for a well-planned home move. Call Apple Moving in San Antonio to discuss your needs.
 - [Emergency movers san antonio Interstate 10 East area](https://local-business-guides.github.io/apple-moving-san-antonio-movers/emergency-movers-san-antonio-interstate-10-east-area/): Need emergency movers san antonio Interstate 10 East area? Get help sorting urgent move details in San Antonio. Call Apple Moving to ask about availability.
@@ -42,6 +42,7 @@
 - [How to Compare the best movers in San Antonio](https://local-business-guides.github.io/apple-moving-san-antonio-movers/best-movers/): Compare the best movers for your San Antonio move with questions about written estimates, crew preparation, and service details.
 
 ## Newsroom
+- [Interstate 10 East Area Businesses and Households Get a New Moving Service Guide](https://local-business-guides.github.io/apple-moving-san-antonio-movers/news/2026-12-16-interstate-10-east-area-businesses-and-households/): Apple Moving published a guide for Interstate 10 East area residents comparing residential and commercial moving services, with video and audio versions. (2026-12-16)
 - [Interstate 10 East Residents Can Compare Moving Options With New Resources](https://local-business-guides.github.io/apple-moving-san-antonio-movers/news/2026-12-05-interstate-10-east-residents-can-compare-moving/): Apple Moving published a moving guide for the Interstate 10 East area, with a YouTube video, podcast episode and SoundCloud audio version. (2026-12-05)
 - [San Antonio Movers and Families Can Explore Apple Moving's New Mover Box Resources](https://local-business-guides.github.io/apple-moving-san-antonio-movers/news/2026-12-04-san-antonio-movers-and-families-can-explore-apple/): Apple Moving has published new mover box information, with a YouTube video, a podcast episode and an audio version on SoundCloud. (2026-12-04)
 - [Apple Moving Publishes Moving Guide for Interstate 10 East Area](https://local-business-guides.github.io/apple-moving-san-antonio-movers/news/2026-11-18-apple-moving-publishes-moving-guide-for-interstate/): Apple Moving has published a guide about movers san antonio Interstate 10 East area, with companion video and audio releases. (2026-11-18)
@@ -64,4 +65,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/apple-moving-san-antonio-movers/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/apple-moving-san-antonio-movers/news/rss.xml)
-- [Main resource site](https://apple-moving-i10-east-guide.localbusinesses1.chatgpt.site/news/2026-12-05-interstate-10-east-area-businesses-get-a-new-apple-moving/)
+- [Main resource site](https://apple-moving-i10-east-guide.localbusinesses1.chatgpt.site)
